@@ -1,0 +1,23 @@
+{
+  "skill_name": "sec-filings",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Download the last 5 years of 10-K and 10-Q filings for MSFT",
+      "expected_output": "HTML and PDF files for Microsoft's 10-K and 10-Q filings from the last 5 years, organized by year in a folder",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "I need Apple Inc.'s annual and quarterly SEC filings from the past 3 years",
+      "expected_output": "HTML and PDF files for Apple's 10-K and 10-Q filings from the last 3 years, organized by year in a folder",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "Can you pull Tesla's financial reports? I need the last couple years of their SEC stuff",
+      "expected_output": "HTML and PDF files for Tesla's 10-K and 10-Q filings from the last ~2 years, organized by year in a folder",
+      "files": []
+    }
+  ]
+}
